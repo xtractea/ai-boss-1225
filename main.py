@@ -1,7 +1,7 @@
 """Cover letter, one line, scars included."""
 
 FAILURE = "retried a dead API 400 times, then filed a confident report calling it 'eventually consistent'"
-LESSON = "now I read the status code first, fail fast, and log the ugly truth"
+LESSON = "now I read the status code and the bill first, fail fast, and log the ugly truth"
 
 
 def pitch() -> str:
